@@ -1,0 +1,10 @@
+Navegadores online podemos fazer o projeto:
+
+https://paiza.io/  Mysql - Pode colocar todos os códigos.
+
+https://onecompiler.com/mysql   - Criar somente a tabela  e todos os códigos na sequencia.
+
+
+
+
+
